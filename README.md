@@ -8,6 +8,7 @@ A lightweight PowerShell script to remove bloatware, disable unwanted features, 
 - Disables AI features (Copilot, AI Recall)
 - Disables Game DVR
 - Disables PrintScreen for Snipping Tool
+- Disables Search Box Suggestions
 - Sets File Explorer to open to "This PC" instead of "Quick Access"
 - Applies Dark Mode
 - Replaces Start Menu with a cleaner version (no pinned apps)
