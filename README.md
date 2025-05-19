@@ -1,9 +1,12 @@
-# Windows Debloater
-
+# Yet Another Windows Debloater
 A lightweight PowerShell script to remove bloatware, disable unwanted features, and optimize Windows.
 
-## Features
+Unlike most debloaters that aggressively strip Windows and often break essential functionality, this script takes a balanced approach. It removes genuine bloatware and disables privacy-invading features while maintaining compatibility with corporate environments, Microsoft Store, and system components that other debloaters typically break. Perfect for users who want a cleaner, faster Windows experience without sacrificing usability or dealing with unexpected issues.
 
+> ## _*Disclaimer*_
+> I do not take any responsibility for use in commercial environments or any damages that may occur from using this script. Use at your own risk.
+
+## Features
 - Removes pre-installed bloatware applications
 - Disables AI features (Copilot, AI Recall)
 - Disables Game DVR
@@ -14,9 +17,7 @@ A lightweight PowerShell script to remove bloatware, disable unwanted features, 
 - Replaces Start Menu with a cleaner version (no pinned apps)
 
 ## Usage
-
 Run the following command in an elevated PowerShell prompt:
-
 ```powershell
 irm https://codeberg.org/shm0rt/Win-Debloater/raw/branch/main/autorun.ps1 | iex
 ```
