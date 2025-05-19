@@ -5,8 +5,11 @@ Invoke-WebRequest -Uri "https://codeberg.org/shm0rt/Win-Debloater/archive/main.z
 # Extract the zip
 Expand-Archive -Path $zipFile -DestinationPath $env:TEMP -Force
 
+# Find the directory containing Debloat.ps1
+$debloatScript = Get-ChildItem -Path $env:TEMP -Recurse -Filter "Debloat.ps1" | Select-Object -First 1
+$extractedDir = $debloatScript.DirectoryName
+
 # Change to the extracted directory
-$extractedDir = Join-Path $env:TEMP "Win-Debloater-main"
 Set-Location -Path $extractedDir
 
 # Run the script
@@ -18,5 +21,5 @@ Read-Host
 
 # Clean up
 Set-Location -Path $env:TEMP
-Remove-Item -Path $extractedDir -Recurse -Force
 Remove-Item -Path $zipFile -Force
+Remove-Item -Path $extractedDir -Recurse -Force
