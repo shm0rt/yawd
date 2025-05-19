@@ -17,12 +17,12 @@ A lightweight PowerShell script to remove bloatware, disable unwanted features, 
 Run the following command in an elevated PowerShell prompt:
 
 ```powershell
-irm https://codeberg.org/shm0rt/Win-Debloater/main/Debloat.ps1 | iex
+irm https://codeberg.org/shm0rt/Win-Debloater/raw/branch/main/Debloat.ps1 | iex
 ```
 
 ## Requirements
 
-- Windows 10/11
+- Windows 11
 - PowerShell 5.1 or later
 - WinGet package manager
 - Administrative privileges
