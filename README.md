@@ -17,7 +17,7 @@ A lightweight PowerShell script to remove bloatware, disable unwanted features, 
 Run the following command in an elevated PowerShell prompt:
 
 ```powershell
-irm https://codeberg.org/shm0rt/Win-Debloater/raw/branch/main/Debloat.ps1 | iex
+irm https://codeberg.org/shm0rt/Win-Debloater/raw/branch/main/install.ps1 | iex
 ```
 
 ## Requirements
