@@ -10,7 +10,6 @@ Unlike most debloaters that aggressively strip Windows and often break essential
 - Disables PrintScreen for Snipping Tool
 - Disables Search Box Suggestions
 - Sets File Explorer to open to "This PC" instead of "Quick Access"
-- Applies Dark Mode
 - Replaces Start Menu with a cleaner version (no pinned apps)
 ## Usage
 Run the following commands in an elevated PowerShell prompt:
